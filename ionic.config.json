@@ -1,0 +1,7 @@
+{
+  "name": "tugas2Cuaca",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
