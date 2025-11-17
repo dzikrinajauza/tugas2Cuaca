@@ -13,7 +13,7 @@
         </ion-toolbar>
       </ion-header>
 
-      <h1>Prakiraan Cuaca Per Jam (Jakarta)</h1>
+      <h1>Prakiraan Cuaca Per Jam</h1>
 
       <div v-if="loading" class="status-message">Memuat data...</div>
 
