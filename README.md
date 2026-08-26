@@ -1,4 +1,4 @@
-# Tugas 2 - Aplikasi Prakiraan Cuaca (tugas2Cuaca)
+# Tugas 2 - Aplikasi Prakiraan Cuaca
 
 Aplikasi frontend sederhana yang menampilkan data prakiraan cuaca per jam untuk wilayah Jakarta, dengan memanfaatkan API publik dari [Open-Meteo](https://open-meteo.com/).
 
