@@ -40,31 +40,11 @@ API tersebut mengembalikan data prakiraan cuaca per jam untuk koordinat Jakarta 
 - [Capacitor](https://capacitorjs.com/) (opsional, untuk build ke Android/iOS)
 - Cypress & Vitest (bawaan template, untuk testing)
 
-## 📂 Struktur Proyek
-
-```
-tugas2Cuaca/
-├── public/               # Aset statis
-├── src/
-│   ├── views/
-│   │   └── HomePage.vue  # Halaman utama - berisi logika fetch & tampilan data cuaca
-│   ├── router/           # Konfigurasi routing
-│   ├── theme/            # Variabel tema Ionic
-│   ├── App.vue           # Root komponen
-│   └── main.ts           # Entry point aplikasi
-├── tests/                # Unit & e2e test (bawaan template)
-├── capacitor.config.ts   # Konfigurasi Capacitor (mobile build)
-├── vite.config.ts        # Konfigurasi Vite
-└── package.json
-```
-
-> Sebagian besar file di root proyek (konfigurasi ESLint, TypeScript, Capacitor, Cypress, dll.) merupakan hasil scaffolding otomatis dari template Ionic Vue, bukan dibuat manual. Logika utama tugas ini seluruhnya berada di `src/views/HomePage.vue`.
-
 ## 🚀 Cara Menjalankan
 
 1. **Clone repository**
    ```bash
-   git clone https://github.com/dzikrinajauza/tugas2Cuaca.git
+   git clone https://github.com/dzikrinajauza/Aplikasi-Prakiraan-Cuaca.git
    cd tugas2Cuaca
    ```
 
